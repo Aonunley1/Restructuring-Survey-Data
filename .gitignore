@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.dropbox
+.dropbox.cache
+.idea/
+
+# Ignore all CSV and Excel files
+*.csv
+*.xlsx
+*.xls
+*.xlsm
+
+# Ignore temporary Excel files (the ones that start with ~$)
+~$*.xlsx
+~$*.xls
